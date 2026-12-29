@@ -5,6 +5,8 @@ airportexit.guide Windhoek guide's newest listed operator. It does what their ma
 does not: it turns the published 2026 rate card into an instant fixed-price quote and a
 one-tap booking request.
 
+Live preview (temporary, GitHub Pages): https://askean.github.io/ets-airport-transfers/
+
 Files:
 
 - `index.html` — the entire page (self-contained CSS + JS, no build step, only Google Fonts externally).
