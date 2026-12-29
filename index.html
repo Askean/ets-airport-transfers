@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ETS Airport Transfers — Fixed-Price Hosea Kutako (WDH) to Windhoek</title>
+<meta name="description" content="Fixed-price Hosea Kutako International Airport transfers to Windhoek with Exclusive Transfer Services (ETS). N$590 per person, VAT included, meet & greet, own fleet and employed drivers. Instant quote, book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1e5aa8; --blue-dark:#164e92; --blue-soft:#e9f1fa;
+  --navy:#1e2a45; --ink:#333f4c; --muted:#5f6f82;
+  --paper:#ffffff; --mist:#f4f7fb; --olive:#8fa33c;
+  --line:#dbe4ef; --radius:14px;
+  --shadow:0 10px 30px rgba(30,42,69,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.display{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.02em;color:var(--navy);line-height:1.02;margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:baseline;gap:9px;text-decoration:none;color:var(--navy)}
+.brand b{font-family:"Bebas Neue",Impact,sans-serif;font-size:29px;letter-spacing:.04em;color:var(--blue);line-height:1}
+.brand span{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.head-cta{display:flex;align-items:center;gap:12px}
+.head-tel{font-weight:700;color:var(--navy);text-decoration:none;font-size:14px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 22px;font:700 15px Manrope,sans-serif;cursor:pointer;text-decoration:none;transition:transform .12s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-wa{background:#25d366;color:#fff}
+.btn-wa:hover{background:#1fb958}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-dark)}
+.btn-ghost{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
+.btn-sm{padding:9px 16px;font-size:14px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(1100px 500px at 85% -10%, rgba(143,163,60,.28), transparent 60%),
+  radial-gradient(900px 520px at 0% 110%, #2b6fc4 0%, transparent 55%),
+  linear-gradient(160deg,#1e2a45 0%,#16365f 55%,#1e5aa8 100%);
+  color:#fff;padding:64px 0 58px}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px, transparent 1px);background-size:22px 22px;pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#cfe1f8;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.hero h1{color:#fff;font-size:clamp(40px,5.4vw,66px);max-width:12ch}
+.hero p.lede{font-size:18px;color:#dbe7f7;max-width:46ch;margin:18px 0 26px}
+.hero-points{display:flex;flex-wrap:wrap;gap:8px 20px;padding:0;margin:0;list-style:none;font-size:14px;font-weight:600;color:#e9f1fa}
+.hero-points li::before{content:"✓";color:var(--olive);font-weight:800;margin-right:7px}
+.trust-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px;max-width:620px}
+.trust-row div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 12px}
+.trust-row b{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-size:28px;letter-spacing:.03em;color:#fff;line-height:1}
+.trust-row span{font-size:11.5px;color:#c9d9ee;letter-spacing:.02em}
+
+/* quote card */
+.quote-card{background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 24px 60px rgba(8,20,40,.35);padding:26px 26px 22px;position:relative}
+.quote-card h2{font-size:30px;color:var(--navy);margin-bottom:4px}
+.quote-card .qsub{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+select,input[type=number]{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:12px 12px;font:600 15px Manrope,sans-serif;color:var(--navy);background:#fff;appearance:none}
+select:focus,input:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.field-row{display:grid;grid-template-columns:1.25fr .75fr;gap:12px}
+.pax{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
+.pax button{width:40px;height:46px;border:0;background:var(--mist);font-size:20px;font-weight:700;color:var(--navy);cursor:pointer}
+.pax button:hover{background:var(--blue-soft);color:var(--blue)}
+.pax input{border:0;text-align:center;border-radius:0;padding:0;height:46px;-moz-appearance:textfield}
+.pax input::-webkit-outer-spin-button,.pax input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.price-box{background:var(--mist);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:4px 0 16px}
+.price-box .pb-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.price-box .pb-main{font-family:"Bebas Neue",Impact,sans-serif;font-size:42px;color:var(--blue);line-height:1.05;letter-spacing:.02em}
+.price-box .pb-main small{font-family:Manrope,sans-serif;font-size:14px;font-weight:600;color:var(--muted);letter-spacing:0;margin-left:4px}
+.price-box .pb-total{font-size:13.5px;color:var(--navy);font-weight:600;margin-top:2px}
+.price-box .pb-note{font-size:12px;color:var(--muted);margin-top:4px}
+.quote-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.quote-actions .btn{padding:14px 12px}
+.qfine{font-size:11.5px;color:var(--muted);margin:6px 0 0;text-align:center}
+.qcall{font-size:14px;font-weight:700;color:var(--navy);margin:12px 0 0;text-align:center}
+.qcall a{color:var(--blue);text-decoration:none;white-space:nowrap}
+.price-box.warn{background:#fff7ea;border-color:#f2d7a8}
+.price-box.warn .pb-main{font-size:20px;font-family:Manrope,sans-serif;font-weight:800;color:#8a5a00;letter-spacing:0}
+
+/* sections */
+section.block{padding:58px 0}
+section.block.alt{background:var(--mist)}
+.sec-head{max-width:640px;margin-bottom:26px}
+.sec-head h2{font-size:clamp(30px,3.6vw,44px)}
+.sec-head p{color:var(--muted);margin:10px 0 0;font-size:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.feature .ico{width:38px;height:38px;border-radius:10px;background:var(--blue-soft);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:12px}
+.feature h3{font-size:23px;margin-bottom:4px}
+.feature p{font-size:14px;color:var(--muted);margin:0}
+
+/* rate tables */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font:700 13.5px Manrope,sans-serif;color:var(--navy);cursor:pointer}
+.tab[aria-selected=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.rate-panel{display:none}
+.rate-panel.on{display:block}
+.rate-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:14px}
+.rate-table th{text-align:left;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);padding:11px 14px;background:#f8fafd;border-bottom:1px solid var(--line);font-weight:700}
+.rate-table td{padding:11px 14px;border-bottom:1px solid #edf2f8;vertical-align:top}
+.rate-table tr:last-child td{border-bottom:0}
+.rate-table td.rt{border-top:1px solid #edf2f8;background:#fbfcfe;font-size:12.5px;color:var(--muted);padding:8px 14px}
+.rate-table tr:last-child td.rt{border-bottom:0}
+.rate-table .num{font-weight:700;color:var(--navy);white-space:nowrap}
+.rate-table .basis{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:1px}
+.basis.pp{background:var(--blue-soft);color:var(--blue)}
+.basis.tr{background:#f0f5e5;color:#5c6f20}
+.rate-note{font-size:12.5px;color:var(--muted);margin:12px 0 0}
+
+/* policies */
+.policy-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.policy{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.policy b{display:block;color:var(--navy);font-size:14px;margin-bottom:2px}
+.policy span{font-size:13.5px;color:var(--muted)}
+
+/* footer */
+footer{background:var(--navy);color:#c9d9ee;padding:44px 0 90px;font-size:13.5px}
+footer h3{color:#fff;font-size:24px;margin-bottom:8px}
+footer a{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+.foot-grid p{margin:4px 0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:18px;font-size:12px;color:#8fa5c4;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* mobile sticky bar */
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+.mobile-bar a{flex:1}
+
+@media (max-width:920px){
+  .hero .wrap{grid-template-columns:1fr;gap:20px}
+  .hero{padding:26px 0 34px}
+  .hero h1{max-width:none;font-size:clamp(34px,8.4vw,52px)}
+  .hero p.lede{font-size:16px;margin:12px 0 16px}
+  .hero-points,.trust-row{display:none}
+  .grid3{grid-template-columns:1fr}
+  .policy-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:18px}
+  .mobile-bar{display:flex}
+  footer{padding-bottom:110px}
+}
+@media (max-width:560px){
+  .hero{padding:18px 0 26px}
+  .hero .wrap{gap:12px}
+  .hero h1{font-size:clamp(30px,8vw,40px)}
+  .hero .eyebrow{margin-bottom:8px}
+  .hero p.lede{display:none}
+  .field-row{grid-template-columns:1.15fr .85fr;gap:8px}
+  .quote-card{padding:18px 16px 16px}
+  .quote-actions{gap:8px}
+  .quote-actions .btn{padding:12px 6px;font-size:13.5px}
+  .rate-table{font-size:13px}
+  .rate-table td,.rate-table th{padding:9px 10px}
+  .head-cta .btn{display:none}
+  .brand span{display:none}
+  .head-tel{display:inline-block;font-size:13.5px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="ETS Airport Transfers">
+      <b>ETS</b><span>Exclusive Transfer Services</span>
+    </a>
+    <div class="head-cta">
+      <a class="head-tel" href="tel:+264811229844" data-track="call_click">+264 81 122 9844</a>
+      <a class="btn btn-wa btn-sm" id="head-wa" href="https://wa.me/264811229844" target="_blank" rel="noopener">WhatsApp us</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Hosea Kutako International · WDH</span>
+      <h1>Fixed-price airport transfers, confirmed in writing.</h1>
+      <p class="lede">Exclusive Transfer Services runs its own fleet with employed drivers between Hosea Kutako and Windhoek — pick your route, see the published 2026 price, book on WhatsApp.</p>
+      <ul class="hero-points">
+        <li>VAT included</li>
+        <li>Meet &amp; greet at arrivals</li>
+        <li>Flight tracked</li>
+        <li>Rate confirmed before you travel</li>
+      </ul>
+      <div class="trust-row">
+        <div><b>20+</b><span>years operating</span></div>
+        <div><b>450+</b><span>transfers a month</span></div>
+        <div><b>45 km</b><span>to Windhoek, ~45 min</span></div>
+        <div><b>24/7</b><span>flight-matched pickups</span></div>
+      </div>
+    </div>
+
+    <div class="quote-card" id="quote">
+      <h2>Get your fixed price</h2>
+      <p class="qsub">2026 rate card · valid 1 Feb 2026 – 31 Jan 2027 · VAT included</p>
+
+      <div class="field">
+        <label for="route">Your route</label>
+        <select id="route" aria-describedby="route-note"></select>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="pax">Guests</label>
+          <div class="pax">
+            <button type="button" id="pax-minus" aria-label="Fewer guests">−</button>
+            <input type="number" id="pax" min="1" max="20" value="2" inputmode="numeric">
+            <button type="button" id="pax-plus" aria-label="More guests">+</button>
+          </div>
+        </div>
+        <div class="field">
+          <label>&nbsp;</label>
+          <select id="direction" aria-label="Direction">
+            <option value="to-city">From airport</option>
+            <option value="to-airport">To airport</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="price-box" id="price-box" aria-live="polite">
+        <div class="pb-label">Your fixed price</div>
+        <div class="pb-main" id="pb-main">N$ 420<small>per person</small></div>
+        <div class="pb-total" id="pb-total">N$ 840 total for 2 guests</div>
+        <div class="pb-note" id="pb-note">Rate confirmed in writing before travel.</div>
+      </div>
+
+      <div class="quote-actions">
+        <a class="btn btn-wa" id="book-wa" href="#" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-ghost" id="book-email" href="#">Email a request</a>
+      </div>
+      <p class="qcall">Prefer to call? <a href="tel:+264811229844" data-track="call_click">+264 81 122 9844</a> — or WhatsApp the same number.</p>
+      <p class="qfine">Bookings: bookings@etstransfers.com · replies during office hours, or anytime on WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Why book ETS</h2>
+      <p>A Windhoek operator with its own fleet, its own workshop and its own employed drivers — not a broker passing your booking to a stranger.</p>
+    </div>
+    <div class="grid3">
+      <div class="feature">
+        <div class="ico">🚘</div>
+        <h3>Own fleet, employed drivers</h3>
+        <p>Sedans, 4x4 SUVs, Quantum buses and stretch Land Cruisers, serviced in-house and driven by ETS's own professional drivers.</p>
+      </div>
+      <div class="feature">
+        <div class="ico">🪧</div>
+        <h3>Meet &amp; greet at arrivals</h3>
+        <p>A name board at Hosea Kutako arrivals, flight tracking, luggage help and a walk straight to the vehicle. Waiting time is included.</p>
+      </div>
+      <div class="feature">
+        <div class="ico">🧾</div>
+        <h3>Fixed price in writing</h3>
+        <p>Published rate card, VAT included, confirmed in writing before you travel. A 5% fuel surcharge, where charged, is a separate line on your quote.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="rates">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>2026 rate card</h2>
+      <p>All rates in Namibian dollars, VAT included, valid 1 February 2026 to 31 January 2027. Each route is billed per person or per transfer as marked.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Rate groups">
+      <button class="tab" role="tab" aria-selected="true" data-panel="airport">Airport &amp; Windhoek</button>
+      <button class="tab" role="tab" aria-selected="false" data-panel="lodge">Lodge &amp; town</button>
+      <button class="tab" role="tab" aria-selected="false" data-panel="long">Long distance</button>
+    </div>
+
+    <div class="rate-panel on" id="panel-airport">
+      <table class="rate-table">
+        <thead><tr><th>Route</th><th>1 guest</th><th>2–4 guests</th><th>5–10 guests</th><th>11+ guests</th></tr></thead>
+        <tbody>
+          <tr><td>Hosea Kutako (HKIA) ↔ Windhoek <span class="basis pp">per person</span></td><td class="num">N$ 590</td><td class="num">N$ 420</td><td class="num">N$ 300</td><td class="num">N$ 220</td></tr>
+          <tr><td>HKIA ↔ Elisenheim <span class="basis pp">per person</span></td><td class="num">N$ 1,080</td><td class="num">N$ 810</td><td class="num">N$ 610</td><td class="num">N$ 460</td></tr>
+          <tr><td>Within Windhoek, same collection point <span class="basis pp">per person</span></td><td class="num">N$ 240</td><td class="num">N$ 190</td><td class="num">N$ 140</td><td class="num">N$ 120</td></tr>
+          <tr><td>Within Windhoek, multiple collection points <span class="basis pp">per person</span></td><td class="num">—</td><td class="num">N$ 210</td><td class="num">N$ 170</td><td class="num">N$ 130</td></tr>
+          <tr><td>Elisenheim ↔ Windhoek <span class="basis pp">per person</span></td><td class="num">N$ 340</td><td class="num">N$ 260</td><td class="num">N$ 200</td><td class="num">N$ 150</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="rate-panel" id="panel-lodge">
+      <table class="rate-table">
+        <thead><tr><th>Route</th><th>1 guest</th><th>2–4 guests</th><th>5–10 guests</th><th>11+ guests</th></tr></thead>
+        <tbody>
+          <tr><td>Windhoek or HKIA ↔ Habitas <span class="basis pp">per person</span></td><td class="num">N$ 1,080</td><td class="num">N$ 810</td><td class="num">N$ 610</td><td class="num">N$ 460</td></tr>
+          <tr><td>Windhoek or HKIA ↔ GocheGanas (1–4 guests) <span class="basis pp">per person</span></td><td class="num">N$ 860</td><td class="num">N$ 590</td><td class="num">—</td><td class="num">—</td></tr>
+          <tr><td>Windhoek or HKIA ↔ GocheGanas (5+ guests) <span class="basis tr">per transfer</span></td><td class="num">—</td><td class="num">—</td><td class="num">N$ 2,520</td><td class="num">N$ 2,940</td></tr>
+          <tr><td>Windhoek or HKIA ↔ Omaanda <span class="basis pp">per person</span></td><td class="num">N$ 830</td><td class="num">N$ 590</td><td class="num">N$ 420</td><td class="num">N$ 290</td></tr>
+          <tr><td>Windhoek or HKIA ↔ Midgard <span class="basis pp">per person</span></td><td class="num">N$ 2,070</td><td class="num">N$ 1,450</td><td class="num">N$ 1,020 <small>(5–7)</small></td><td class="num">—</td></tr>
+          <tr><td>Windhoek or HKIA ↔ Naankuse <span class="basis pp">per person</span></td><td class="num">N$ 1,290</td><td class="num">N$ 900</td><td class="num">N$ 640</td><td class="num">N$ 450</td></tr>
+          <tr><td>Windhoek ↔ Sun Karros <span class="basis pp">per person</span></td><td class="num">N$ 760</td><td class="num">N$ 520</td><td class="num">N$ 360</td><td class="num">N$ 260</td></tr>
+          <tr><td>HKIA ↔ Sun Karros <span class="basis pp">per person</span></td><td class="num">N$ 1,590</td><td class="num">N$ 1,130</td><td class="num">N$ 780</td><td class="num">N$ 550</td></tr>
+          <tr><td>Windhoek ↔ Okapuka <span class="basis pp">per person</span></td><td class="num">N$ 680</td><td class="num">N$ 480</td><td class="num">N$ 290</td><td class="num">N$ 250</td></tr>
+          <tr><td>HKIA ↔ Okapuka <span class="basis pp">per person</span></td><td class="num">N$ 1,250</td><td class="num">N$ 880</td><td class="num">N$ 610</td><td class="num">N$ 440</td></tr>
+          <tr><td>Windhoek ↔ Okahandja <span class="basis pp">per person</span></td><td class="num">N$ 1,060</td><td class="num">N$ 880</td><td class="num">N$ 610</td><td class="num">N$ 440</td></tr>
+          <tr><td>HKIA ↔ Okahandja <span class="basis pp">per person</span></td><td class="num">N$ 2,160</td><td class="num">N$ 1,520</td><td class="num">N$ 1,060</td><td class="num">N$ 750</td></tr>
+          <tr><td>Windhoek ↔ Rehoboth <span class="basis pp">per person</span></td><td class="num">N$ 1,060</td><td class="num">N$ 750</td><td class="num">N$ 520</td><td class="num">N$ 360</td></tr>
+          <tr><td>HKIA ↔ Rehoboth <span class="basis pp">per person</span></td><td class="num">N$ 1,530</td><td class="num">N$ 1,070</td><td class="num">N$ 750</td><td class="num">N$ 520</td></tr>
+          <tr><td>Windhoek ↔ Out of Nature, Omeya, Auas View or Strawberry Farm <span class="basis pp">per person</span></td><td class="num">N$ 450</td><td class="num">N$ 310</td><td class="num">N$ 230</td><td class="num">N$ 170</td></tr>
+          <tr><td>HKIA ↔ Out of Nature, Omeya, Auas View or Strawberry Farm <span class="basis pp">per person</span></td><td class="num">N$ 930</td><td class="num">N$ 640</td><td class="num">N$ 450</td><td class="num">N$ 310</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="rate-panel" id="panel-long">
+      <table class="rate-table">
+        <thead><tr><th>Route</th><th>1 guest</th><th>2–5 guests</th><th>6–10 guests</th></tr></thead>
+        <tbody>
+          <tr><td>Windhoek or HKIA ↔ Sossusvlei area <span class="basis tr">per transfer</span></td><td class="num">N$ 12,080</td><td class="num">N$ 15,710</td><td class="num">N$ 20,410</td></tr>
+          <tr><td>Windhoek or HKIA ↔ Okonjima <span class="basis tr">per transfer</span></td><td class="num">N$ 6,500</td><td class="num">N$ 8,440</td><td class="num">N$ 10,970</td></tr>
+          <tr><td>Windhoek or HKIA ↔ Otjiwarongo <span class="basis tr">per transfer</span></td><td class="num">N$ 6,700</td><td class="num">N$ 8,700</td><td class="num">N$ 11,310</td></tr>
+          <tr><td>Windhoek or HKIA ↔ Ongava <span class="basis tr">per transfer</span></td><td class="num">N$ 12,080</td><td class="num">N$ 15,710</td><td class="num">N$ 20,410</td></tr>
+          <tr><td>Windhoek or HKIA ↔ Swakopmund <span class="basis tr">per transfer</span></td><td class="num">N$ 7,650</td><td class="num">N$ 9,940</td><td class="num">N$ 12,370</td></tr>
+          <tr><td>Windhoek or HKIA ↔ Lüderitz <span class="basis tr">per transfer</span></td><td class="num">N$ 11,850</td><td class="num">N$ 15,410</td><td class="num">N$ 20,020</td></tr>
+          <tr><td>Windhoek or HKIA ↔ Rosh Pinah <span class="basis tr">per transfer</span></td><td class="num">N$ 10,780</td><td class="num">N$ 13,100</td><td class="num">N$ 18,560</td></tr>
+          <tr><td>Windhoek or HKIA ↔ Oranjemund <span class="basis tr">per transfer</span></td><td class="num">N$ 12,470</td><td class="num">N$ 16,180</td><td class="num">N$ 21,190</td></tr>
+        </tbody>
+      </table>
+      <p class="rate-note">Long-distance transfers run in daylight only, not after sunset or before sunrise. Multi-day programmes, corporate chauffeur by the hour and routes not listed are quoted on request.</p>
+    </div>
+    <p class="rate-note">Charged in Namibian dollars (NAD, N$). Other currencies are guide conversions only.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Good to know before you book</h2>
+      <p>The rules that matter, in plain words — every one of them is confirmed in writing with your booking.</p>
+    </div>
+    <div class="policy-grid">
+      <div class="policy"><b>Waiting time included</b><span>90 minutes for airport pickups, 30 minutes for Windhoek pickups. After that N$ 50 per 30 minutes.</span></div>
+      <div class="policy"><b>Children</b><span>Ages 0–5 travel free; their own booster seat is required. Ages 6–12 pay 50% and must travel with an adult.</span></div>
+      <div class="policy"><b>Late-night surcharge</b><span>Transfers after midnight and before 04:00, within Windhoek, carry a N$ 720 surcharge.</span></div>
+      <div class="policy"><b>Cancellations</b><span>Free up to 2 hours before pickup from Windhoek, 4 hours from the airport, 48 hours from outside the Windhoek area.</span></div>
+      <div class="policy"><b>No-shows</b><span>Charged at the full rate. Tell us your flight number so we can track it.</span></div>
+      <div class="policy"><b>Extras</b><span>Gratuities at your discretion. Trailer available at N$ 750 per day. Free water on trips outside the Windhoek area.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>Exclusive Transfer Services</h3>
+        <p>20 Palladium Street, Prosperita<br>Windhoek, Namibia, 9000</p>
+        <p>Airport, point-to-point, town-to-town and corporate transfers across Namibia, on our own fleet with our own drivers.</p>
+      </div>
+      <div>
+        <h3>Book now</h3>
+        <p><a href="https://wa.me/264811229844" target="_blank" rel="noopener">WhatsApp +264 81 122 9844</a></p>
+        <p><a href="tel:+264811229844">Call +264 81 122 9844</a></p>
+        <p><a href="mailto:bookings@etstransfers.com">bookings@etstransfers.com</a></p>
+      </div>
+      <div>
+        <h3>Rates</h3>
+        <p>2026 card valid 1 February 2026 to 31 January 2027.</p>
+        <p>All prices in Namibian dollars, VAT included.</p>
+        <p>Every rate confirmed in writing before you travel.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Exclusive Transfer Services (ETS). All rights reserved.</span>
+      <span>Booking page by Bramble Interactive</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-wa" id="mob-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn btn-ghost" href="tel:+264811229844" data-track="call_click">Call</a>
+  <a class="btn btn-blue" href="#quote">Quote</a>
+</div>
+
+<script>
+/* ------------------------------------------------------------------ *
+ * CONFIG — set GA4_MEASUREMENT_ID to activate first-party analytics.
+ * ------------------------------------------------------------------ */
+var ETS_CONFIG = {
+  ga4: "", // e.g. "G-XXXXXXXXXX"
+  ref: "ets-airport-landing"
+};
+
+(function () {
+  "use strict";
+
+  var WA_NUMBER = "264811229844";
+  var EMAIL = "bookings@etstransfers.com";
+
+  /* ---------- rate card data (2026 card, VAT incl.) ---------- */
+  // tiers: [maxGuests, price, label]  (maxGuests 99 = open ended)
+  var ROUTES = [
+    { id: "wdh-city", group: "Airport & Windhoek", label: "Hosea Kutako (HKIA) ↔ Windhoek", basis: "pp", tiers: [[1, 590, "1 guest"], [4, 420, "2–4 guests"], [10, 300, "5–10 guests"], [99, 220, "11+ guests"]] },
+    { id: "wdh-elisenheim-airport", group: "Airport & Windhoek", label: "HKIA ↔ Elisenheim", basis: "pp", tiers: [[1, 1080, "1 guest"], [4, 810, "2–4 guests"], [10, 610, "5–10 guests"], [99, 460, "11+ guests"]] },
+    { id: "wdh-local-same", group: "Airport & Windhoek", label: "Within Windhoek — same collection point", basis: "pp", tiers: [[1, 240, "1 guest"], [4, 190, "2–4 guests"], [10, 140, "5–10 guests"], [99, 120, "11+ guests"]] },
+    { id: "wdh-local-multi", group: "Airport & Windhoek", label: "Within Windhoek — multiple collection points", basis: "pp", min: 2, tiers: [[4, 210, "2–4 guests"], [10, 170, "5–10 guests"], [99, 130, "11+ guests"]] },
+    { id: "wdh-elisenheim-city", group: "Airport & Windhoek", label: "Elisenheim ↔ Windhoek", basis: "pp", tiers: [[1, 340, "1 guest"], [4, 260, "2–4 guests"], [10, 200, "5–10 guests"], [99, 150, "11+ guests"]] },
+
+    { id: "habitas", group: "Lodge & town", label: "Windhoek or HKIA ↔ Habitas", basis: "pp", tiers: [[1, 1080, "1 guest"], [4, 810, "2–4 guests"], [10, 610, "5–10 guests"], [99, 460, "11+ guests"]] },
+    { id: "gocheganas-1-4", group: "Lodge & town", label: "Windhoek or HKIA ↔ GocheGanas (1–4 guests)", basis: "pp", max: 4, tiers: [[1, 860, "1 guest"], [4, 590, "2–4 guests"]] },
+    { id: "gocheganas-5", group: "Lodge & town", label: "Windhoek or HKIA ↔ GocheGanas (5+ guests)", basis: "transfer", min: 5, tiers: [[10, 2520, "5–10 guests"], [99, 2940, "11+ guests"]] },
+    { id: "omaanda", group: "Lodge & town", label: "Windhoek or HKIA ↔ Omaanda", basis: "pp", tiers: [[1, 830, "1 guest"], [4, 590, "2–4 guests"], [10, 420, "5–10 guests"], [99, 290, "11+ guests"]] },
+    { id: "midgard", group: "Lodge & town", label: "Windhoek or HKIA ↔ Midgard", basis: "pp", max: 7, tiers: [[1, 2070, "1 guest"], [4, 1450, "2–4 guests"], [7, 1020, "5–7 guests"]] },
+    { id: "naankuse", group: "Lodge & town", label: "Windhoek or HKIA ↔ Naankuse", basis: "pp", tiers: [[1, 1290, "1 guest"], [4, 900, "2–4 guests"], [10, 640, "5–10 guests"], [99, 450, "11+ guests"]] },
+    { id: "sun-karros-city", group: "Lodge & town", label: "Windhoek ↔ Sun Karros", basis: "pp", tiers: [[1, 760, "1 guest"], [4, 520, "2–4 guests"], [10, 360, "5–10 guests"], [99, 260, "11+ guests"]] },
+    { id: "sun-karros-airport", group: "Lodge & town", label: "HKIA ↔ Sun Karros", basis: "pp", tiers: [[1, 1590, "1 guest"], [4, 1130, "2–4 guests"], [10, 780, "5–10 guests"], [99, 550, "11+ guests"]] },
+    { id: "okapuka-city", group: "Lodge & town", label: "Windhoek ↔ Okapuka", basis: "pp", tiers: [[1, 680, "1 guest"], [4, 480, "2–4 guests"], [10, 290, "5–10 guests"], [99, 250, "11+ guests"]] },
+    { id: "okapuka-airport", group: "Lodge & town", label: "HKIA ↔ Okapuka", basis: "pp", tiers: [[1, 1250, "1 guest"], [4, 880, "2–4 guests"], [10, 610, "5–10 guests"], [99, 440, "11+ guests"]] },
+    { id: "okahandja-city", group: "Lodge & town", label: "Windhoek ↔ Okahandja", basis: "pp", tiers: [[1, 1060, "1 guest"], [4, 880, "2–4 guests"], [10, 610, "5–10 guests"], [99, 440, "11+ guests"]] },
+    { id: "okahandja-airport", group: "Lodge & town", label: "HKIA ↔ Okahandja", basis: "pp", tiers: [[1, 2160, "1 guest"], [4, 1520, "2–4 guests"], [10, 1060, "5–10 guests"], [99, 750, "11+ guests"]] },
+    { id: "rehoboth-city", group: "Lodge & town", label: "Windhoek ↔ Rehoboth", basis: "pp", tiers: [[1, 1060, "1 guest"], [4, 750, "2–4 guests"], [10, 520, "5–10 guests"], [99, 360, "11+ guests"]] },
+    { id: "rehoboth-airport", group: "Lodge & town", label: "HKIA ↔ Rehoboth", basis: "pp", tiers: [[1, 1530, "1 guest"], [4, 1070, "2–4 guests"], [10, 750, "5–10 guests"], [99, 520, "11+ guests"]] },
+    { id: "lodges-city", group: "Lodge & town", label: "Windhoek ↔ Out of Nature, Omeya, Auas View or Strawberry Farm", basis: "pp", tiers: [[1, 450, "1 guest"], [4, 310, "2–4 guests"], [10, 230, "5–10 guests"], [99, 170, "11+ guests"]] },
+    { id: "lodges-airport", group: "Lodge & town", label: "HKIA ↔ Out of Nature, Omeya, Auas View or Strawberry Farm", basis: "pp", tiers: [[1, 930, "1 guest"], [4, 640, "2–4 guests"], [10, 450, "5–10 guests"], [99, 310, "11+ guests"]] },
+
+    { id: "sossusvlei", group: "Long distance", label: "Windhoek or HKIA ↔ Sossusvlei area", basis: "transfer", tiers: [[1, 12080, "1 guest"], [5, 15710, "2–5 guests"], [10, 20410, "6–10 guests"]] },
+    { id: "okonjima", group: "Long distance", label: "Windhoek or HKIA ↔ Okonjima", basis: "transfer", tiers: [[1, 6500, "1 guest"], [5, 8440, "2–5 guests"], [10, 10970, "6–10 guests"]] },
+    { id: "otjiwarongo", group: "Long distance", label: "Windhoek or HKIA ↔ Otjiwarongo", basis: "transfer", tiers: [[1, 6700, "1 guest"], [5, 8700, "2–5 guests"], [10, 11310, "6–10 guests"]] },
+    { id: "ongava", group: "Long distance", label: "Windhoek or HKIA ↔ Ongava", basis: "transfer", tiers: [[1, 12080, "1 guest"], [5, 15710, "2–5 guests"], [10, 20410, "6–10 guests"]] },
+    { id: "swakopmund", group: "Long distance", label: "Windhoek or HKIA ↔ Swakopmund", basis: "transfer", tiers: [[1, 7650, "1 guest"], [5, 9940, "2–5 guests"], [10, 12370, "6–10 guests"]] },
+    { id: "luderitz", group: "Long distance", label: "Windhoek or HKIA ↔ Lüderitz", basis: "transfer", tiers: [[1, 11850, "1 guest"], [5, 15410, "2–5 guests"], [10, 20020, "6–10 guests"]] },
+    { id: "roshpinah", group: "Long distance", label: "Windhoek or HKIA ↔ Rosh Pinah", basis: "transfer", tiers: [[1, 10780, "1 guest"], [5, 13100, "2–5 guests"], [10, 18560, "6–10 guests"]] },
+    { id: "oranjemund", group: "Long distance", label: "Windhoek or HKIA ↔ Oranjemund", basis: "transfer", tiers: [[1, 12470, "1 guest"], [5, 16180, "2–5 guests"], [10, 21190, "6–10 guests"]] }
+  ];
+
+  /* ---------- build route <select> ---------- */
+  var routeSel = document.getElementById("route");
+  var groups = [];
+  ROUTES.forEach(function (r) {
+    var g = groups[groups.length - 1];
+    if (!g || g.name !== r.group) { g = { name: r.group, items: [] }; groups.push(g); }
+    g.items.push(r);
+  });
+  groups.forEach(function (g) {
+    var og = document.createElement("optgroup");
+    og.label = g.name;
+    g.items.forEach(function (r) {
+      var o = document.createElement("option");
+      o.value = r.id;
+      o.textContent = r.label;
+      og.appendChild(o);
+    });
+    routeSel.appendChild(og);
+  });
+
+  var paxInput = document.getElementById("pax");
+  var priceBox = document.getElementById("price-box");
+  var pbMain = document.getElementById("pb-main");
+  var pbTotal = document.getElementById("pb-total");
+  var pbNote = document.getElementById("pb-note");
+  var bookWa = document.getElementById("book-wa");
+  var bookEmail = document.getElementById("book-email");
+  var mobWa = document.getElementById("mob-wa");
+  var headWa = document.getElementById("head-wa");
+  var dirSel = document.getElementById("direction");
+  var lastQuoteKey = "";
+
+  function money(n) { return "N$ " + n.toLocaleString("en-US"); }
+
+  function currentRoute() {
+    var id = routeSel.value;
+    for (var i = 0; i < ROUTES.length; i++) if (ROUTES[i].id === id) return ROUTES[i];
+    return ROUTES[0];
+  }
+
+  function evaluate() {
+    var r = currentRoute();
+    var pax = parseInt(paxInput.value, 10);
+    if (!pax || pax < 1) pax = 1;
+    if (pax > 20) pax = 20;
+    paxInput.value = pax;
+
+    if (r.min && pax < r.min) {
+      priceBox.classList.add("warn");
+      pbMain.textContent = "Minimum " + r.min + " guests";
+      pbTotal.textContent = "This route is priced from " + r.min + " guests.";
+      pbNote.textContent = "";
+      return { route: r, pax: pax, tier: null, price: null };
+    }
+    if (r.max && pax > r.max) {
+      priceBox.classList.add("warn");
+      pbMain.textContent = "Up to " + r.max + " guests";
+      pbTotal.textContent = "For more guests, ask ETS for a tailored quote.";
+      pbNote.textContent = "";
+      return { route: r, pax: pax, tier: null, price: null };
+    }
+
+    var tier = null;
+    for (var i = 0; i < r.tiers.length; i++) if (pax <= r.tiers[i][0]) { tier = r.tiers[i]; break; }
+    if (!tier) {
+      priceBox.classList.add("warn");
+      pbMain.textContent = "Ask for a quote";
+      pbTotal.textContent = "This group size is quoted on request.";
+      pbNote.textContent = "";
+      return { route: r, pax: pax, tier: null, price: null };
+    }
+
+    priceBox.classList.remove("warn");
+    var price = tier[1];
+    if (r.basis === "pp") {
+      pbMain.innerHTML = money(price) + "<small>per person</small>";
+      pbTotal.textContent = money(price * pax) + " total for " + pax + (pax === 1 ? " guest" : " guests") + " · VAT included";
+    } else {
+      pbMain.innerHTML = money(price) + "<small>per transfer</small>";
+      pbTotal.textContent = "Whole vehicle for " + pax + (pax === 1 ? " guest" : " guests") + " · VAT included";
+    }
+    pbNote.textContent = "Rate confirmed in writing before travel.";
+    return { route: r, pax: pax, tier: tier, price: price };
+  }
+
+  function utmParams() {
+    var u = {};
+    try {
+      var p = new URLSearchParams(location.search);
+      ["utm_source", "utm_medium", "utm_campaign"].forEach(function (k) {
+        if (p.get(k)) u[k] = p.get(k);
+      });
+    } catch (e) {}
+    return u;
+  }
+
+  function track(name, params) {
+    if (ETS_CONFIG.ga4 && typeof window.gtag === "function") {
+      window.gtag("event", name, params || {});
+    }
+    // also expose for tag-manager / manual inspection
+    (window.__etsEvents = window.__etsEvents || []).push({ name: name, params: params || {}, at: Date.now() });
+  }
+
+  function buildMessage() {
+    var q = evaluate();
+    var u = utmParams();
+    var origin = u.utm_source || "direct";
+    var dirTxt = dirSel.value === "to-airport" ? "to the airport" : "from the airport";
+    var priceTxt = q.price != null
+      ? (q.route.basis === "pp"
+          ? money(q.price) + " per person (" + money(q.price * q.pax) + " total)"
+          : money(q.price) + " per transfer")
+      : "to be quoted";
+    var lines = [
+      "Hello ETS — booking request from your Airport Transfers page (ref: " + ETS_CONFIG.ref + " / " + origin + ")",
+      "",
+      "Route: " + q.route.label + " (" + dirTxt + ")",
+      "Guests: " + q.pax,
+      "Price shown: " + priceTxt,
+      "",
+      "Date & time: ",
+      "Flight number: ",
+      "Pickup / drop-off: ",
+      "Name: ",
+      "",
+      "Please confirm the rate and vehicle in writing."
+    ];
+    return lines.join("\n");
+  }
+
+  function updateLinks() {
+    var msg = buildMessage();
+    bookWa.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
+    mobWa.href = bookWa.href;
+    headWa.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent("Hello ETS — I'd like to book an airport transfer.");
+    var q = evaluate();
+    var subject = "Transfer booking request — " + q.route.label + " — " + q.pax + " guest" + (q.pax === 1 ? "" : "s");
+    bookEmail.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(msg);
+  }
+
+  function refresh(fireQuoteEvent) {
+    updateLinks();
+    var q = evaluate();
+    var key = q.route.id + "|" + q.pax;
+    if (fireQuoteEvent && key !== lastQuoteKey && q.price != null) {
+      lastQuoteKey = key;
+      var u = utmParams();
+      track("generate_quote", {
+        route_id: q.route.id, route: q.route.label, guests: q.pax,
+        basis: q.route.basis, price_nzd: q.price,
+        utm_source: u.utm_source || "", utm_medium: u.utm_medium || ""
+      });
+    }
+  }
+
+  routeSel.addEventListener("change", function () { refresh(true); });
+  dirSel.addEventListener("change", updateLinks);
+  paxInput.addEventListener("input", function () { refresh(true); });
+  document.getElementById("pax-minus").addEventListener("click", function () {
+    paxInput.value = Math.max(1, (parseInt(paxInput.value, 10) || 1) - 1); refresh(true);
+  });
+  document.getElementById("pax-plus").addEventListener("click", function () {
+    paxInput.value = Math.min(20, (parseInt(paxInput.value, 10) || 1) + 1); refresh(true);
+  });
+
+  function onBookClick(method) {
+    var q = evaluate();
+    var u = utmParams();
+    track("book_click", {
+      method: method, route_id: q.route.id, route: q.route.label, guests: q.pax,
+      basis: q.route.basis, price_nzd: q.price,
+      utm_source: u.utm_source || "", utm_medium: u.utm_medium || ""
+    });
+  }
+  bookWa.addEventListener("click", function () { onBookClick("whatsapp"); });
+  mobWa.addEventListener("click", function () { onBookClick("whatsapp"); });
+  bookEmail.addEventListener("click", function () { onBookClick("email"); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-track="call_click"]'), function (a) {
+    a.addEventListener("click", function () { track("call_click", { placement: "header" }); });
+  });
+
+  /* tabs */
+  Array.prototype.forEach.call(document.querySelectorAll(".tab"), function (t) {
+    t.addEventListener("click", function () {
+      Array.prototype.forEach.call(document.querySelectorAll(".tab"), function (x) { x.setAttribute("aria-selected", "false"); });
+      Array.prototype.forEach.call(document.querySelectorAll(".rate-panel"), function (p) { p.classList.remove("on"); });
+      t.setAttribute("aria-selected", "true");
+      document.getElementById("panel-" + t.dataset.panel).classList.add("on");
+    });
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* GA4 loader (only when an ID is configured) */
+  if (ETS_CONFIG.ga4) {
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + ETS_CONFIG.ga4;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", ETS_CONFIG.ga4);
+  }
+
+  refresh(true);
+})();
+</script>
+</body>
+</html>
